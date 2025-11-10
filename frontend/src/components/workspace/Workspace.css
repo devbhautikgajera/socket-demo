@@ -1,0 +1,54 @@
+.workspace {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.workspace-header {
+  background: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.workspace-header h1 {
+  margin: 0;
+  color: #333;
+}
+
+.workspace-content {
+  padding: 2rem;
+}
+
+.tasks-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tasks-section h2 {
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+.tasks-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.task-card {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #f9f9f9;
+}
+
+.task-card h3 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.task-card p {
+  margin: 0;
+  color: #666;
+}
+
